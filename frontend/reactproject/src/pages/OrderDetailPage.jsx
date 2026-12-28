@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import './OrderDetailPage.css';
-const API_BASE = 'http://127.0.0.1:8000/api';
+const API_BASE = import.meta.env.VITE_API_BASE || 'http://127.0.0.1:8000/api';
 export default function OrderDetailPage() {
     const { id } = useParams(); const navigate = useNavigate();
     const [order, setOrder] = useState(null); const [error, setError] = useState('');

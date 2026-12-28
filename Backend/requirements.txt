@@ -6,3 +6,4 @@ whitenoise
 Pillow
 djangorestframework-simplejwt
 requests
+cryptography

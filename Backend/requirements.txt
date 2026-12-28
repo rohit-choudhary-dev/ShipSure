@@ -3,7 +3,15 @@ djangorestframework
 django-cors-headers
 gunicorn
 whitenoise
-Pillow
 djangorestframework-simplejwt
 requests
 cryptography
+joblib
+scikit-learn
+pandas
+numpy
+Pillow
+djangorestframework
+django-cors-headers
+PyJWT
+whitenoise

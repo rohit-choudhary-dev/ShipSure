@@ -25,7 +25,8 @@ SECRET_KEY = "django-insecure-@&@vdg8)wvk_=umm-p=w3p20&%tt9vas**h)y*vf8pn!$4m)+o
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+# ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -78,14 +79,20 @@ WSGI_APPLICATION = "ShipSure.wsgi.application"
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.mysql',
+#         'NAME': 'shipsure_db',
+#         'USER': 'root',
+#         'PASSWORD': 'Root',
+#         'HOST': 'localhost',
+#         'PORT': '3306',
+#     }
+# }
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'shipsure_db',
-        'USER': 'root',
-        'PASSWORD': 'Root',
-        'HOST': 'localhost',
-        'PORT': '3306',
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 

@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box
+}
+
+.od-page {
+    min-height: 100vh;
+    background: #f4f6f8;
+    font-family: Inter, Arial, sans-serif;
+    color: #111827
+}
+
+.od-main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 26px 32px 48px
+}
+
+.od-back {
+    border: 0;
+    background: none;
+    padding: 0;
+    color: #0f766e;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px
+}
+
+.od-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 10px 0 20px
+}
+
+.od-head h1 {
+    margin: 0;
+    font-size: 28px
+}
+
+.od-pill {
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap
+}
+
+.od-pill.high {
+    background: #fee2e2;
+    color: #b91c1c
+}
+
+.od-pill.medium {
+    background: #fef3c7;
+    color: #b45309
+}
+
+.od-pill.low {
+    background: #dcfce7;
+    color: #15803d
+}
+
+.od-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 20px;
+    align-items: start
+}
+
+.od-left {
+    display: grid;
+    gap: 20px
+}
+
+.od-card {
+    background: #fff;
+    border: 1px solid #e7ebef;
+    border-radius: 12px;
+    padding: 22px 24px
+}
+
+.od-card h2 {
+    margin: 0 0 16px;
+    font-size: 16px
+}
+
+.od-card p {
+    color: #6b7280;
+    line-height: 1.55;
+    margin: 0 0 18px
+}
+
+.od-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 28px
+}
+
+.od-fields span {
+    display: block;
+    color: #8a94a6;
+    font-size: 12px;
+    margin-bottom: 4px
+}
+
+.od-fields b {
+    font-size: 14px;
+    font-weight: 600
+}
+
+.od-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap
+}
+
+.od-actions button {
+    background: #fff;
+    border: 1px solid #d8dee6;
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-weight: 700;
+    cursor: pointer
+}
+
+.od-actions .od-primary {
+    background: #0f766e;
+    border-color: #0f766e;
+    color: #fff
+}
+
+.od-actions .od-danger {
+    color: #b91c1c;
+    border-color: #fecaca
+}
+
+.od-sub {
+    font-size: 13px;
+    margin-top: -10px !important
+}
+
+.od-factor {
+    margin-bottom: 18px
+}
+
+.od-factor>div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 14px;
+    margin-bottom: 7px
+}
+
+.od-factor b {
+    color: #b91c1c
+}
+
+.od-track {
+    height: 8px;
+    background: #eef1f5;
+    border-radius: 999px;
+    overflow: hidden
+}
+
+.od-track i {
+    display: block;
+    height: 100%;
+    border-radius: 999px
+}
+
+.od-track i.red {
+    background: #b91c1c
+}
+
+.od-track i.orange {
+    background: #f59e0b
+}
+
+.od-model {
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 12px;
+    margin-top: 22px
+}
+
+.od-msg {
+    padding: 48px;
+    text-align: center;
+    font-family: Arial, sans-serif
+}
+
+@media(max-width:800px) {
+    .od-layout {
+        grid-template-columns: 1fr
+    }
+
+    .od-main {
+        padding: 22px 16px 40px
+    }
+
+    .od-head {
+        align-items: flex-start;
+        flex-direction: column
+    }
+}

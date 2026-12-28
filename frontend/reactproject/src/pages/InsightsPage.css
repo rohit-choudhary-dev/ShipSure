@@ -1,0 +1,138 @@
+.insights-page {
+    min-height: 100vh;
+    background: #f8fafc;
+    font-family: Inter, Arial, sans-serif;
+    color: #0f172a;
+}
+
+.insights-topbar {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    padding: 14px 32px;
+    background: #fff;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.insights-logo {
+    font-weight: 800;
+    font-size: 19px;
+}
+
+.insights-logo-icon {
+    color: #0f766e;
+}
+
+.insights-nav {
+    display: flex;
+    gap: 26px;
+    flex: 1;
+}
+
+.insights-nav a {
+    color: #475569;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.insights-nav a.active {
+    color: #0f766e;
+    font-weight: 700;
+}
+
+.insights-top-right {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.insights-logout {
+    border: 0;
+    background: none;
+    color: #0f766e;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+}
+
+.insights-main {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 28px 24px 48px;
+}
+
+.insights-main h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.insights-sub {
+    margin: 5px 0 22px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.insights-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.insights-panel {
+    background: #fff;
+    border: 1px solid #eef2f7;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.insights-panel h2 {
+    margin: 0 0 18px;
+    font-size: 16px;
+}
+
+.insights-row {
+    display: grid;
+    grid-template-columns: 140px 1fr 42px;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.insights-row b {
+    color: #0f172a;
+    text-align: right;
+}
+
+.insights-track {
+    height: 13px;
+    background: #f1f5f9;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.insights-bar {
+    height: 100%;
+    border-radius: 99px;
+}
+
+.insights-reason {
+    margin: 0 0 12px;
+    color: #475569;
+    font-size: 15px;
+}
+
+.insights-empty {
+    color: #94a3b8;
+}
+
+@media (max-width: 900px) {
+    .insights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .insights-nav {
+        display: none;
+    }
+}
